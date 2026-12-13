@@ -5,7 +5,9 @@
 Eve Little Sister Monitor watches the game traffic coming from your Android emulator, decodes it, and gives you a live view of who is in your system, what they are flying, and when something looks like a gatecamp. Everything runs on your own PC: no account, no server, no telemetry.
 
 [**Download the latest release**](../../releases/latest) · [User Guide](USER-GUIDE.md)
+
 [Discord Here](https://discord.gg/HmJ2BkE6VJ)
+
 If link to discord not working, then add me: @evelittlesister
 ---
 
